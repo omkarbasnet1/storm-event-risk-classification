@@ -39,8 +39,8 @@ The U.S. records more than 30,000 storm events a year, ranging from minor nuisan
 | Naive Bayes | 52.07% | 0.38 | 69.60% | 0.69 |
 
 <p>
-  <img src="figures/model_accuracy.png" width="48%">
-  <img src="figures/svm_confusion_matrix.png" width="40%">
+  <img src="model_accuracy.png" width="48%">
+  <img src="svm_confusion_matrix.png" width="40%">
 </p>
 
 SVM was the best model in the report and the strongest of the realistic models here. Naive Bayes is the weakest because its feature-independence assumption doesn't fit a label built directly from magnitude and fatalities. Random Forest's 100% in the notebook signals the leakage issue described below, not a better model.
