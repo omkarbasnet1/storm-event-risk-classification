@@ -7,6 +7,7 @@ Course project (Texas Tech University, Department of Computer Science) that clas
 📄 Full report: [`Data_Science_Report.pdf`](Data_Science_Report.pdf)
 📓 Notebook: [`storm_event_risk_classification.ipynb`](storm_event_risk_classification.ipynb)
 
+> **About the code.** The original coursework code was lost. The notebook in this repository is a **reconstruction** that follows the method described in the report, using the public NOAA data. Some details are not recorded in the report (for example the exact risk thresholds and sample sizes), so results from the notebook **will differ** from the numbers in the report. The numbers in the Results section below are the ones published in the report.
 
 ## Problem
 
